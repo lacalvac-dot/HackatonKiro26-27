@@ -1,0 +1,36 @@
+{
+  "entidad": {
+    "denominacion": "Asociación Demo Solidaria (ficticia)",
+    "nif": "G00000007",
+    "acogida": true
+  },
+  "donantes": [
+    {
+      "id": "D1",
+      "nombre": "Ana Ejemplo García",
+      "nif": "12345678Z",
+      "domicilio": "Calle Ficticia 1, 00000 Ciudad Demo",
+      "fechaConsentimiento": "2026-01-10"
+    },
+    {
+      "id": "D2",
+      "nombre": "Luis Prueba Martín",
+      "nif": "00000001R",
+      "domicilio": "Avenida Inventada 22, 00000 Ciudad Demo",
+      "fechaConsentimiento": "2026-02-03"
+    },
+    {
+      "id": "D3",
+      "nombre": "Empresa Demo S.L.",
+      "nif": "B12345674",
+      "domicilio": "Plaza Ejemplo 5, 00000 Ciudad Demo",
+      "fechaConsentimiento": "2026-03-15"
+    }
+  ],
+  "donaciones": [
+    { "id": "DON-2026-0001", "donanteId": "D1", "fecha": "2026-01-15", "importe": 50, "formaPago": "Transferencia bancaria" },
+    { "id": "DON-2026-0002", "donanteId": "D2", "fecha": "2026-02-20", "importe": 120.5, "formaPago": "Tarjeta" },
+    { "id": "DON-2026-0003", "donanteId": "D3", "fecha": "2026-06-30", "importe": 1000, "formaPago": "Domiciliación bancaria" },
+    { "id": "DON-2026-0004", "donanteId": "D1", "fecha": "2026-11-05", "importe": 25, "formaPago": "Efectivo" }
+  ]
+}
